@@ -1,0 +1,10 @@
+Hello world.
+This is a sample corpus.
+Word prediction is a feature of this application.
+The quick brown fox jumps over the lazy dog.
+I am happy to help you.
+This is an example of a text corpus.
+Natural Language Processing is a field of artificial intelligence.
+Apache OpenNLP is a machine learning based toolkit for the processing of natural language text.
+I hope you find this useful.
+Have a great day.
